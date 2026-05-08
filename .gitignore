@@ -1,0 +1,8 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+.wwebjs_session_clean/
+.wwebjs_*/
+data/
+.env
+*.log
